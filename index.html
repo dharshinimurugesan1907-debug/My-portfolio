@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dharshini | Biomedical Engineer Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: #e5e7eb;
+    line-height: 1.7;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #111b2e;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(135deg, #0b1120, #172c49);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    color: white;
+    margin: 15px 0;
+}
+
+.hero h2 {
+    color: #38bdf8;
+    font-size: 24px;
+}
+
+.hero p {
+    max-width: 650px;
+    color: #b9c6d8;
+    margin: 15px 0 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #0284c7;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    width: fit-content;
+}
+
+.btn:hover {
+    background: #0369a1;
+}
+
+.section-title {
+    font-size: 32px;
+    color: #38bdf8;
+    margin-bottom: 25px;
+}
+
+.about, .contact {
+    background: #111b2e;
+}
+
+.skills, .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #18263b;
+    border: 1px solid #263b55;
+    padding: 25px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #c1ccda;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.card a {
+    color: #38bdf8;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #080e19;
+    color: #94a3b8;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+    nav a {
+        margin: 5px;
+        font-size: 12px;
+    }
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">DHARSHINI.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <p>HELLO! WELCOME TO MY PORTFOLIO</p>
+    <h1>Hi, I'm Dharshini</h1>
+    <h2>Biomedical Engineering Student</h2>
+    <p>
+        Passionate about healthcare innovation, medical technology,
+        artificial intelligence and engineering solutions.
+        Exploring ideas that connect technology with healthcare.
+    </p>
+    <a href="#projects" class="btn">Explore My Projects</a>
+</section>
+
+<section class="about" id="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+        I am a Biomedical Engineering student interested in developing
+        innovative healthcare solutions through engineering and technology.
+        I enjoy working with electronics, programming, medical equipment,
+        product design and artificial intelligence.
+    </p>
+    <br>
+    <p>
+        My learning journey includes hands-on project development,
+        industrial training, prototyping and exploring emerging technologies.
+    </p>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills & Interests</h2>
+    <div class="skills">
+        <div class="card">
+            <h3>Programming</h3>
+            <p>C, Python, HTML, CSS, JavaScript</p>
+        </div>
+        <div class="card">
+            <h3>Design & Prototyping</h3>
+            <p>Fusion 360, 3D Printing, UI/UX Design</p>
+        </div>
+        <div class="card">
+            <h3>Electronics & IoT</h3>
+            <p>Arduino, ESP32, RFID, Sensors</p>
+        </div>
+        <div class="card">
+            <h3>Biomedical Technology</h3>
+            <p>Medical Equipment, Biomedical Instrumentation, Healthcare Technology</p>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects">
+
+        <div class="card">
+            <h3>01. GynaeVision</h3>
+            <p>
+                An AI-assisted gynaecological ultrasound screening concept
+                designed to support preliminary risk assessment and
+                specialist referral, especially in rural healthcare.
+            </p>
+            <a href="IntelliNova-BME05.pptx">View SIH Presentation</a>
+        </div>
+
+        <div class="card">
+            <h3>02. RFID Inventory Management</h3>
+            <p>
+                An inventory management system using RFID to track
+                equipment allocation, user activity and return records.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>03. Newborn Red Reflex Screening</h3>
+            <p>
+                A student prototype concept using camera-based imaging
+                and image quality assessment to support newborn red
+                reflex screening documentation.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>04. 3D Printer AI Monitoring</h3>
+            <p>
+                A project focused on exploring AI-based monitoring
+                of 3D printing processes and print quality.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="experience">
+    <h2 class="section-title">Training & Experience</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Protosem</h3>
+            <p>Innovation Engineer training journey with hands-on learning in product development, industrial technology and prototyping.</p>
+        </div>
+        <div class="card">
+            <h3>FORT</h3>
+            <p>Innovation Engineer Intern.</p>
+        </div>
+        <div class="card">
+            <h3>Prashan Medical Technologies</h3>
+            <p>Internship involving hands-on training and learning about medical equipment.</p>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <p>Interested in innovation, collaboration and learning opportunities.</p>
+    <br>
+    <a class="btn" href="https://github.com/dharshinimurugesan1907-debug">
+        Visit My GitHub
+    </a>
+    <br><br>
+    <p>Email: Add your professional email here</p>
+    <p>LinkedIn: Add your LinkedIn profile here</p>
+</section>
+
+<footer>
+    <p>© 2026 Dharshini | Biomedical Engineering Portfolio</p>
+    <p>Designed with passion for healthcare innovation.</p>
+</footer>
+
+</body>
+</html>
